@@ -1,26 +1,26 @@
 TODO: Add descriptions
 ## Logika gry
-* Boisko - Pitch
+### Boisko - Pitch
 - Tło
 - Ograniczenia
 - Bramki
-* Dysk - Disc
+### Dysk - Disc
 - Obrazek
 - Promień
 - Położenie
 - Prędkość
-* Obijak - Mallet
+### Obijak - Mallet
 - Obrazek (2 kolory)
 - Promień
 - Położenie - ograniczone do swojej połowy boiska
 - Prędkość
-* Gracz - Player
+### Gracz - Player
 - Nazwa
 - Punkty
 - Obijak
-* Gra - Game
+### Gra - Game
 - Timer
-* Tablica wyników - ScoreBoard
+### Tablica wyników - ScoreBoard
 - wyświetlanie punktów graczy
 - wyświetlanie czasu (Timer)
 

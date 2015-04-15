@@ -4,6 +4,9 @@ TODO: Add descriptions
 - Tło
 - Ograniczenia
 - Bramki
+### Bramka - Goal
+- Ograniczenia
+- Player
 ### Dysk - Disc
 - Obrazek
 - Promień
@@ -20,6 +23,7 @@ TODO: Add descriptions
 - Obijak
 ### Gra - Game
 - Timer
+- sprawdzanie czy gra się ma skończyć (Timer, Score)
 ### Tablica wyników - ScoreBoard
 - wyświetlanie punktów graczy
 - wyświetlanie czasu (Timer)

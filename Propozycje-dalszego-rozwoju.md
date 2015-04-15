@@ -1,0 +1,4 @@
+- Dwa widoki boiska w zależności od trybu gry (widok poziomy, pionowy)
+- Gracz komputerowy
+- Większa ilość dysków
+- GUI - Menu

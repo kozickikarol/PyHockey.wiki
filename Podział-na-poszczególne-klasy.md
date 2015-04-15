@@ -6,7 +6,7 @@ TODO: Add descriptions
 * Gracz - Player
 * Gra - Game
 
-# Fizyka gry
+## Fizyka gry
 -
 
 ## Kontroler ruchu

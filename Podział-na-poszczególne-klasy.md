@@ -4,9 +4,11 @@ TODO: Add descriptions
 - Tło
 - Ograniczenia
 - Bramki
+
 ### Bramka - Goal
 - Ograniczenia
 - Player
+
 ### Dysk - Disc
 - Obrazek
 - Promień

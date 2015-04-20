@@ -14,18 +14,22 @@ TODO: Add descriptions
 - Promień
 - Położenie
 - Prędkość
+
 ### Obijak - Mallet
 - Obrazek (2 kolory)
 - Promień
 - Położenie - ograniczone do swojej połowy boiska
 - Prędkość
+
 ### Gracz - Player
 - Nazwa
 - Punkty
 - Obijak
+
 ### Gra - Game
 - Timer
 - sprawdzanie czy gra się ma skończyć (Timer, Score)
+
 ### Tablica wyników - ScoreBoard
 - wyświetlanie punktów graczy
 - wyświetlanie czasu (Timer)

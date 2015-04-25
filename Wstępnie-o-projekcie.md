@@ -4,9 +4,13 @@
 Celem naszego kodzenia będzie napisanie gry która będzie jak najbardziej przypominała AirHockeya. Głownym założeniem jest możliwość komunikacji z grą za pomocą kamery.
 
 ## Wykorzystywane oprogramowanie
-Do obsługi kamery oraz rysowania na ekranie wykorzystamy OpenCV. Najlepiej aby każdy zapoznał się z pakietem, przykładowy tutorial.
+Do obsługi kamery wykorzystamy OpenCV. Najlepiej aby każdy zapoznał się z pakietem, przykładowy tutorial.
 
 [Python - OpenCV](https://opencv-python-tutroals.readthedocs.org/en/latest/py_tutorials/py_tutorials.html)
+
+Wtępnie mieliśmy używać OpenCV także do rysowania jednak po głębszej analizie prościej będzie wykorzystać pakiet PyGame, ponieważ wiele, rzeczy jest tam już gotowych do użycia.
+
+[PyGame](http://pygame.org/news.html)
 
 ## Milestones
 * Stworzenie boiska, dysku, obijaka :), gracza + zaimplementowanie ich podstawowych funkcjonalności, kolizje
